@@ -48,11 +48,11 @@ cp -r /tmp/claude-skill-memory-promotion/memory-promotion ~/.claude/skills/memor
 Or as a project-scoped skill, copy it into `.claude/skills/memory-promotion/`
 inside a specific project instead of `~/.claude/skills/`.
 
-### Claude.ai
-
-1. Zip the `memory-promotion/` folder (just that subfolder, not this repo).
-2. Settings → Capabilities → Skills → Upload skill.
-3. Select the zip.
+This skill only works in Claude Code — it reconciles local files
+(`CLAUDE.md`, `MEMORY.md`, project memory) that don't exist outside it.
+On claude.ai, there's nothing to install: paste your web-chat memory
+into a normal conversation and ask Claude to reconcile it against
+your other stores instead.
 
 ## Use
 

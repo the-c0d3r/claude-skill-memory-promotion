@@ -41,7 +41,7 @@ invocation replaces what would otherwise be a manual diff across every
 Copy the `memory-promotion/` folder into your skills directory:
 
 ```bash
-git clone https://github.com/<owner>/claude-skill-memory-promotion.git /tmp/claude-skill-memory-promotion
+git clone https://github.com/the-c0d3r/claude-skill-memory-promotion.git /tmp/claude-skill-memory-promotion
 cp -r /tmp/claude-skill-memory-promotion/memory-promotion ~/.claude/skills/memory-promotion
 ```
 
